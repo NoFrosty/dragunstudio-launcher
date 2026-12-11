@@ -47,7 +47,7 @@
     "rimraf": "^3.0.2",
     "string-format": "^2.0.0",
     "ts-bus": "^2.3.1",
-    "unzipper": "^0.10.11",
+    "unzipper": "^0.12.4",
     "vee-validate": "^3.4.5",
     "vue": "^2.6.12",
     "vue-async-computed": "^3.9.0",
